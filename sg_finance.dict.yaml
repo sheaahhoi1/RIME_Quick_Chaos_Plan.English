@@ -1,0 +1,32 @@
+# Rime dictionary
+# encoding: utf-8
+# XX
+#
+
+---
+name: sg_finance
+version: "0.01a"
+sort: by_weight
+#use_preset_vocabulary：选择是否导入默认词汇表【八股文】〔true 或 false〕,不要干擾詞庫
+use_preset_vocabulary: false
+columns:
+  - text #第一列字／詞
+  - code #第二列碼
+  - weight #第三列字／詞頻
+  - stem #第四列造詞碼
+...
+籌碼分佈
+大股東
+股價
+股票
+股票價格
+股票軟體
+股市
+行情
+基本分析
+基本面
+技術分析
+排序
+市盈率
+收益率
+指標
