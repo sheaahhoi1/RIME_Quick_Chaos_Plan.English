@@ -88,7 +88,8 @@ speller:
 
 translator:
   dictionary: quick35+6.ext
-  prism: quick35+6.ext
+  #  rm_2free_dictionary                 # 網絡大詞庫目錄
+  #prism: quick35+6.ext
   enable_charset_filter: true           # 开启字符集过滤,限制生辟字
   enable_completion: true               # 是否显示编码未输入完整的词条
   enable_sentence: true                # 句子输入模式
