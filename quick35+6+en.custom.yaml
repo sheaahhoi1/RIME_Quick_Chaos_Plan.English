@@ -1,7 +1,8 @@
 # Rime schema settings
 # encoding: utf-8
 patch:
-  __include: easy_en:/patch_quick35+6
+  #这正是easy_en「给中文方案接入简易英文输入」要的標準指令
+  __include: easy_en:/patch
   #速成風格檔
   translator/dictionary: rm_2free_dictionary quick35+6+eng_2free emoji_suggestion
   easy_en/use_wordninja_rs_lua_module: true
