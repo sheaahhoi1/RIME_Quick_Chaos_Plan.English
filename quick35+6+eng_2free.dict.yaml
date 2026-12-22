@@ -1,0 +1,21 @@
+---
+name: quick35+6+eng_2free               # 注意name和文件名一致
+version: "2024.09.15"
+use_preset_vocabulary: true
+sort: by_weight
+# 此处为 输入法所用到的词库，既补充拓展词库的地方
+# 词库，通用大集合
+#英文詞庫en_dicts
+#==主題詞庫(這類是繁化詞庫)==
+#==中國輸入法平台詞庫(QQ/SG/百度/訊飛)==
+import_tables:
+  - 2free_eng_dicts/en          # 雾凇拼音詞庫,英文詞庫
+  - 2free_eng_dicts/en_ext      # 雾凇拼音詞庫擴展,同上
+  - 2free_eng_dicts/easy_en      # easy_en詞庫擴展,同上
+  - 2free_eng_dicts/melt_eng      # melt_eng詞庫擴展,同上
+# 泛用字符,英文及中英混输词库
+  - 2free_eng_dicts/melt_mult_language
+# 用户自定义词库(英文),雖然你可以自定任何文字包括中文
+  - quick35+6+en_2free_eng_custom
+
+...

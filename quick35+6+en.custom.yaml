@@ -1,0 +1,8 @@
+# Rime schema settings
+# encoding: utf-8
+patch:
+  __include: easy_en:/patch_quick35+6
+  #速成風格檔
+  translator/dictionary: rm_2free_dictionary quick35+6+eng_2free emoji_suggestion
+  easy_en/use_wordninja_rs_lua_module: true
+  easy_en/wordninja_rs_lua_module_path: "/PATH/wordninja-rs-lua_dll/wordninja.dll"

@@ -23,8 +23,36 @@
 #
 # 此行之后不能写注释
 
+Amazon	amazon	100
+googlepay	googlepay	100
+applepay	applepay	100
+samsungpay	samsungpay	100
+gmail	gmail	100
+Chrome	chrome	100
+Line	line	100
+Word	word	100
+Excel	excel	100
+power	power	100
+PowerPoint	power	100
+PlayStation	play	100
+BiliBili	bili	100
+Steam	steam	100
+Nvidia	nvid	100
+Notion	notion	100
+Outlook	outlook	100
+Discord	discord	100
+Telegram	teleg	100
+WeChat	wecha	100
+Whatsapp	whats	100
+Youtube	youtube	100
+instagram	insta	100
+DeepSeek	deepseek	100
+Viu	viu	100
+tvb	tvb	100
+B站	byr	100
+P站	pyr	100
+主C	ygc	100
+C位	cot 100
 
-googlepay	googlepay
-applepay	applepay
-samsungpay	samsungpay
+
 

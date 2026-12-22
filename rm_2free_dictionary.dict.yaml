@@ -1,0 +1,54 @@
+---
+name: rm_2free_dictionary              # 注意name和文件名一致
+version: "2024.09.15"
+use_preset_vocabulary: true
+sort: by_weight
+# 此处为 输入法所用到的词库，既补充拓展词库的地方
+# 词库，通用大集合
+#繁體詞庫,繁化詞庫部份用字不當自行處理cht_dictscht_dicts
+#其他詞庫,詞暫歸類到cht下是原因是常用
+#簡體詞庫,不知能不能自動轉換cn_dicts
+#==主題詞庫(這類是繁化詞庫)==
+#==中國輸入法平台詞庫(QQ/百度/訊飛)==
+import_tables:
+  - 2free_dicts/anime          # 動漫詞庫
+  - 2free_dicts/cantonese      # 廣東話詞庫
+  - 2free_dicts/chat           # 聊天詞庫
+  - 2free_dicts/game           # 遊戲詞庫
+  - 2free_dicts/hakka          # 客家詞庫
+  - 2free_dicts/moe            # moe
+  - 2free_dicts/place          # 地方詞庫,有修改過"葵涌",翠屏邨
+  - 2free_dicts/punctuation      # 標點,有修改過
+  - 2free_dicts/quicksymbols          # 速成擴展,z啟動希臘字母,平假名等
+  - 2free_dicts/quicksymbolsde         # 速成擴展,y啟動希臘字母,平假名等
+  - 2free_dicts/sc-dictionary(samejack)         # 繁簡大詞庫samejack,https://github.com/samejack/sc-dictionary
+  - 2free_dicts/ice_cn_dicts_base      # 雾凇拼音詞庫,收錄华宇野风系统词库,清华大学开源词库,现代汉语常用词表,腾讯词向量
+  - 2free_dicts/ice_cn_dicts_ext      # 雾凇拼音詞庫擴展,同上
+  - 2free_dicts/ice_cn_dicts_tencent      # 雾凇拼音騰訊詞庫LAB    
+  - 2free_dicts/history      # 歷史詞庫A
+  - 2free_dicts/lun      # 歷史詞庫B
+  - 2free_dicts/movie      # 影片詞庫
+  - 2free_dicts/music      # 音樂詞庫
+  - 2free_dicts/physics      # 物理詞庫
+  - 2free_dicts/sgmain      # 搜狗詞庫
+  - 2free_dicts/sgplus      # 搜狗詞庫+
+  - 2free_dicts/sgplus2      # 搜狗詞庫+2
+  - 2free_dicts/sg_finance    # 搜狗金融詞庫
+  - 2free_dicts/sg_IT      # 搜狗IT詞庫
+  - 2free_dicts/sg_mobile_vocabulary      # 搜狗手機用詞詞庫
+  - 2free_dicts/sg_Cantonese      # 搜狗粵語詞庫
+  - 2free_dicts/sg_diet      # 搜狗飲食詞庫
+  - 2free_dicts/sg_daily      # 搜狗日常詞庫
+  - 2free_dicts/sg_travel      # 搜狗旅行詞庫
+  - 2free_dicts/sg_cosmetic      # 搜狗美容詞庫
+  - 2free_dicts/sg_Relative_title      # 搜狗親戚詞庫
+  - 2free_dicts/sg_hk      # 搜狗香港词庫
+  - 2free_dicts/Baidu_hk      # 百度香港词庫
+  - 2free_dicts/Baidu_idiom      # 百度成語词庫
+  - 2free_dicts/Baidu_Finance      # 百度財經词庫
+  - 2free_dicts/B_jp_map      # 百度日本地名词庫
+  - 2free_dicts/Baidu_mobile      # 百度手機用詞词庫
+  - 2free_dicts/B_Internet_slang      # 百度網絡用語词庫
+# 用户自定义词库(中文),雖然你可以自定任何文字包括英文
+  - 2free_dictionary_custom
+...

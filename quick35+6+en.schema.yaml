@@ -21,22 +21,26 @@ schema:
 switches:
 # 默認開啓Unihan全字集    
   - name: ascii_mode
-    reset: 0
+    reset: 1
     states: [ 中文, 英文 ]
   - name: full_shape
     states: [ 半角, 全角 ]
     reset: 0
   - name: simplification
     states: [ 漢字, 汉字 ]
-  - name: traditionalization
-    states: [ 简, 繁 ]
+  - name: simplification
+    states: [ 繁, 日 ]  
   - name: emoji
     reset: 1
     states: [ "😫", "🤩" ]  
+    reset: 0
+  - name: traditionalization
+    states: [简, 繁]
     reset: 1
   - name: ascii_punct
     states: [ 。，, ．， ]        #中西文标点切换开关,0 为中文句读，1 为西文标点。
     reset: 1
+
 
 engine:
   processors:
@@ -67,6 +71,8 @@ engine:
     #- table_translator@custom_phrase    # 自定义XX目錄 custom_phrase.txt
   filters:
     - simplifier
+    - simplifier@japan_shinjitai            # 日語漢字舊體(繁)/新體(簡/全新)切換
+    - simplifier@traditionalization            # 簡繁切換
     - simplifier@emoji            # Emoji翻譯器專用位置
     - uniquifier
 
@@ -81,8 +87,8 @@ speller:
   auto_select: true                     #自動上屛【true或false】
 
 translator:
-  dictionary: quick35+6
-  prism: quick35+6
+  dictionary: quick35+6.ext
+  prism: quick35+6.ext
   enable_charset_filter: true           # 开启字符集过滤,限制生辟字
   enable_completion: true               # 是否显示编码未输入完整的词条
   enable_sentence: true                # 句子输入模式
@@ -109,7 +115,7 @@ melt_eng:
   #dictionary: easy_en
   enable_completion: true   # 禁止造句,英文模式下出现带有☯图案的无意义单词,这是因为开启了造句功能而导致的，连续输入增强需依靠该功能才能工作（开启连续输入增强后会自动隐藏这些单词）。
   enable_sentence: false  # 禁用用户词典
-  initial_quality: "-1"     # 英文权重-1,可能在最後
+  initial_quality: "-1"     # 英文权重-1
   spelling_hints: 15        # 1詞輸入碼量
   comment_format:          # 自定义提示码
     - xform/.*//           # 清空提示码（就是没有那个小尾巴）
@@ -150,8 +156,16 @@ custom_casual:
 traditionalize:
   option_name: traditionalization
   opencc_config: s2t.json  # s2t.json | s2hk.json | s2tw.json | s2twp.json
-  tips: none               # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
-  tags: [ abc, number,  luna_pinyin]  # 限制在对应 tag，不对其他如反查的内容做简繁转换
+  tips: char               # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
+  tags: [ abc, number]  # 限制在对应 tag，不对其他如反查的内容做简繁转换
+
+#繁日語新體切換
+japan_shinjitai:
+    option_name: japan_shinjitai
+    opencc_config: t2jp.json  # 是日語舊體/新體切換,但應該不全面
+    tips: char               # 转换提示: all 都显示 | char 仅单字显示 | none 不显示。
+    tags: [ abc, number]  # 限制在对应 tag，不对其他如反查的内容做简繁转换
+
 
 # Emoji
 emoji:
